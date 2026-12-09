@@ -78,6 +78,8 @@ class ADCCalculator:
             affine=dwi_img.affine,
             header=dwi_img.header
         )
+        
+        adc_img.set_data_dtype(np.float32)
 
         return nib.as_closest_canonical(adc_img)
 
